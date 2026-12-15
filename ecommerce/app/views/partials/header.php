@@ -15,18 +15,11 @@
                         <li class="scroll-to-section">
                             <a href="#top" class="active">Home</a>
                         </li>
-
-                        <li class="scroll-to-section">
-                            <a href="#men">Men's</a>
-                        </li>
-
-                        <li class="scroll-to-section">
-                            <a href="#women">Women's</a>
-                        </li>
-
-                        <li class="scroll-to-section">
-                            <a href="#kids">Kid's</a>
-                        </li>
+                        <?php foreach ($categories as $categorie): ?>
+                            <li>
+                                <a href="/categorie/<?= (int) $categorie['id'] ?>"><?= htmlspecialchars($categorie['nom']) ?></a>
+                            </li>
+                        <?php endforeach; ?>
 
                         <li class="submenu">
                             <a href="javascript:;">Pages</a>

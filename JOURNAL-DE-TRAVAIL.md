@@ -87,6 +87,40 @@ Donne-moi toutes les commandes pour copier dans le dossier ecommerce les fichier
 - **Fichier(s) et commit concernés :** `public/assets/` et les dossiers créés dans `ecommerce/`. Commit à renseigner après validation.
 - **Explication personnelle :** La commande `mkdir -p` crée les dossiers nécessaires au projet. La commande `cp -r` copie les fichiers du template dans le dossier public pour que le navigateur puisse charger les CSS, les images et les fichiers JavaScript.
 
+### Prompt n° 2
+
+- **Date et heure :** 15-12-2026
+- **Auteur :** RABENANDRASANA Lalaina Andrianina
+- **Outil et modèle :** Claude Sonnet 
+- **Étape concernée :** Étape 1
+- **Objectif visé :** Faire réaliser l'étape 1 (catégories et menu issu de la base)
+
+**Prompt envoyé :**
+
+```text
+comment faire l'etape 1
+```
+
+**Réponse de l'IA (résumé en 2 à 5 lignes) :**
+
+> L'IA n'a pas écrit le code. Elle a expliqué les points de l'étape 1 d'après le sujet : table `categorie` dans `sql/schema.sql`, fonction `liste_categories()` dans `app/models/categorie.php`, appel dans `page()` et boucle `foreach` dans `partials/header.php`.
+
+**Utilisation de la réponse :** `utilisée telle quelle`
+
+- **Modifications faites par l'étudiant et raison :**
+- **Vérification :**
+- **Fichier(s) et commit concernés :**
+- **Explication personnelle :**
+
+
+
+**Utilisation de la réponse :** `utilisée telle quelle`
+
+- **Modifications faites par l'étudiant et raison :**
+- **Vérification :**
+- **Fichier(s) et commit concernés :** `sql/schema.sql`, `data/shop.db`, `app/models/categorie.php`, `public/index.php`, `app/views/partials/header.php`. Commit à renseigner.
+- **Explication personnelle :**
+
 ### Récapitulatif des prompts
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
@@ -122,10 +156,10 @@ git shortlog -sne --all
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | Un chemin relatif est cherché à partir de l'URL affichée : sur `/categorie/1`, le navigateur irait chercher `/categorie/assets/...`, qui n'existe pas. Avec le `/` au début, le chemin part toujours de la racine du site. | Sans `/`, le chemin dépend de la page affichée, donc les CSS, JS et images ne se chargent plus sur des routes comme `/produit/3`. Avec `/assets/...`, le dossier visé est toujours `public/assets/`, quelle que soit l'URL. |
 | Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
-| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
+| Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | Faire apparaître le menu des catégories sur toutes les pages. Il fallait appeler `liste_categories()` dans la fonction `page()` plutôt que dans chaque route, pour que le header reçoive toujours `$categories`. | Découper le template en `layout.php`, `header.php` et `footer.php`. Il fallait comprendre comment `Flight::render` injecte chaque partie dans le layout avec `$header`, `$contenu` et `$footer`. |
 
 ---
 
@@ -134,7 +168,7 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 | oui|  |
-| 1 | | |
+| 1 | oui| |
 | 2 | | |
 | 3 | | |
 | 4 | | |
@@ -150,9 +184,8 @@ git shortlog -sne --all
 - [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
 - [x] Tous les membres ont des commits à leur nom
 - [x] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
-

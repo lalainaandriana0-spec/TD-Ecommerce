@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Antonio RANOASY | ChatGPT | fait |  |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Antonio RANOASY | ChatGPT | fait | b37c9a4  |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
@@ -51,7 +51,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| 15/12/2026 | 15:30 | 16:00 | Antonio RANOASY | 0 | Préparation de l'arborescence du projet, copie des assets du template et début de l'intégration avec FlightPHP | `public/assets/`, `public/index.php`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `public/.htaccess` |  | OK |
+| 15/12/2026 | 15:30 | 16:00 | Antonio RANOASY | 0 | Préparation de l'arborescence du projet, copie des assets du template et début de l'intégration avec FlightPHP | `public/assets/`, `public/index.php`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `public/.htaccess` |  b37c9a4 | OK |
 | | | | | | | | | |
 
 ---
@@ -91,7 +91,7 @@ Donne-moi toutes les commandes pour copier dans le dossier ecommerce les fichier
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | RANOASY Safidimahafaka Antonio | 0  | Utilisée telle quelle |  |
+| 1 | RANOASY Safidimahafaka Antonio | 0  | Utilisée telle quelle | b37c9a4  |
 
 ---
 

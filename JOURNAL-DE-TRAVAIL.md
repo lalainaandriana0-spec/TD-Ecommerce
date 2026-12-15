@@ -35,7 +35,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Antonio RANOASY | ChatGPT | fait | b37c9a4  |
-| 1 | Table `categorie`, menu issu de la base | | | | |
+| 1 | Table `categorie`, menu issu de la base | Lalaina RABENANDRASANA | Claude | fait |9e98d2b  |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | 15/12/2026 | 15:30 | 16:00 | Antonio RANOASY | 0 | Préparation de l'arborescence du projet, copie des assets du template et début de l'intégration avec FlightPHP | `public/assets/`, `public/index.php`, `app/views/layout.php`, `app/views/partials/header.php`, `app/views/partials/footer.php`, `app/views/home.php`, `public/.htaccess` |  b37c9a4 | OK |
-| | | | | | | | | |
+| 15/12/2026 | 16:10 | 16:30| Lalaina RABENANDRASANA | 1 | Création de la table `categorie` avec les catégories de départ, de la fonction `liste_categories()` et du menu du header généré par une boucle | `sql/schema.sql`, `data/shop.db`, `app/models/categorie.php`, `public/index.php`, `app/views/partials/header.php` |9e98d2b  |OK |
 
 ---
 
@@ -91,14 +91,14 @@ Donne-moi toutes les commandes pour copier dans le dossier ecommerce les fichier
 
 - **Date et heure :** 15-12-2026
 - **Auteur :** RABENANDRASANA Lalaina Andrianina
-- **Outil et modèle :** Claude Sonnet 
+- **Outil et modèle :** Claude Sonnet 5.5
 - **Étape concernée :** Étape 1
 - **Objectif visé :** Faire réaliser l'étape 1 (catégories et menu issu de la base)
 
 **Prompt envoyé :**
 
 ```text
-comment faire l'etape 1
+guide moi  dans l'étape 1 de mon projet
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
@@ -126,6 +126,7 @@ comment faire l'etape 1
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
 | 1 | RANOASY Safidimahafaka Antonio | 0  | Utilisée telle quelle | b37c9a4  |
+| 2 | RABENANDRASANA Lalaina Andrianina | 1 | Utilisée telle quelle | 9e98d2b |
 
 ---
 
@@ -168,7 +169,7 @@ git shortlog -sne --all
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
 | 0 | oui|  |
-| 1 | oui| |
+| 1 |oui | |
 | 2 | | |
 | 3 | | |
 | 4 | | |
